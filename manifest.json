@@ -1,0 +1,20 @@
+{
+  "name": "Rick and Morty System",
+  "short_name": "R&M System",
+  "start_url": "/dashboard.html",
+  "display": "standalone",
+  "background_color": "#141414",
+  "theme_color": "#e50914",
+  "icons": [
+    {
+      "src": "https://rickandmortyapi.com/api/character/avatar/1.jpeg",
+      "sizes": "192x192",
+      "type": "image/jpeg"
+    },
+    {
+      "src": "https://rickandmortyapi.com/api/character/avatar/1.jpeg",
+      "sizes": "512x512",
+      "type": "image/jpeg"
+    }
+  ]
+}
